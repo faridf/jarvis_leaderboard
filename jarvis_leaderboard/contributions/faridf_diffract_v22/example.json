@@ -1,0 +1,4 @@
+[
+ {"id":"synthetic-1","input":"The chemical formula is: Si.\nThe XRD pattern shows main peaks at: 28.4°(1.0), 47.3°(0.55), 56.1°(0.32)."},
+ {"id":"synthetic-2","input":"The chemical formula is: NaCl.\nThe XRD pattern shows main peaks at: 31.7°(1.0), 45.5°(0.72), 56.5°(0.12), 66.2°(0.20)."}
+]

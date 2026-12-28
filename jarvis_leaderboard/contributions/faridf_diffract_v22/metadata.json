@@ -1,0 +1,25 @@
+{
+    "model_name": "Diffract Full v2.2",
+    "project_url": "https://github.com/faridf/jarvis_leaderboard/tree/diffract-full-v22/jarvis_leaderboard/contributions/faridf_diffract_v22",
+    "date_submitted": "12-28-2026",
+    "author_email": "10730617+faridf@users.noreply.github.com",
+    "database_version": "10-26-2026",
+    "team_name": "faridf",
+    "language": "python",
+    "os": "macOS",
+    "software_used": "numpy,torch,spglib",
+    "hardware_used": "Mac mini CPU",
+    "git_url": [
+        "https://github.com/faridf/jarvis_leaderboard/tree/diffract-full-v22/jarvis_leaderboard/contributions/faridf_diffract_v22"
+    ],
+    "base_model": "Custom neural indexing and autoregressive site generator",
+    "time_taken_seconds": {
+        "AI-AtomGen-diffract-dft_3d-test-rmse.csv.zip": "",
+        "AI-AtomGen-diffract_a-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_b-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_c-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_alpha-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_beta-dft_3d-test-mae.csv.zip": "",
+        "AI-AtomGen-diffract_gamma-dft_3d-test-mae.csv.zip": ""
+    }
+}
